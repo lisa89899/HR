@@ -1,0 +1,11 @@
+CREATE TABLE TotalSalesPeopleAttrition
+(
+Attrition string,
+Department string,
+JobSatisfaction int,
+MonthlyIncome int,
+);
+ 
+SELECT TotalSalesPeopleAttrition COUNT(Attrition) AS TotalSalesPeopleNonAttrition
+FROM Employee_sales
+ WHERE Attriction IS NULL;
