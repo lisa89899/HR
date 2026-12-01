@@ -1,0 +1,26 @@
+1) CREATE TABLE employee_sales
+(
+Attrition string,
+Department string,
+JobSatisfaction int,
+MonthlyIncome int,
+);
+ 
+SELECT * FROM employee_sales LIMIT 10;
+ 
+2)
+ 
+INSERT OVERWRITE TABLE employee_sales
+SELECT Attrition, Department, JobSatisfaction, ROUND (MonthlyIncome, -3)
+FROM employee;
+ 
+3)
+INSERT OVERWRITE TABLE employee_sales
+SELECT *
+FROM employee_sales
+WHERE Department LIKE "%Sales%";
+ 
+ 
+ 
+4) SELECT * FROM Employee_Sales
+ORDER BY JobSatisfaction DESC;
